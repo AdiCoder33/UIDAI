@@ -81,13 +81,11 @@ fig_dual.update_layout(
     title="Comparative Trend Analysis: OHRS, ATGI, and Anomaly Scores",
     xaxis=dict(title="Month"),
     yaxis=dict(
-        title="OHRS / Anomaly Score",
-        titlefont=dict(color="#3498db"),
+        title=dict(text="OHRS / Anomaly Score", font=dict(color="#3498db")),
         tickfont=dict(color="#3498db")
     ),
     yaxis2=dict(
-        title="ATGI",
-        titlefont=dict(color="#e74c3c"),
+        title=dict(text="ATGI", font=dict(color="#e74c3c")),
         tickfont=dict(color="#e74c3c"),
         anchor="x",
         overlaying="y",
